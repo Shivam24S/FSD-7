@@ -1,0 +1,12 @@
+.container {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.box {
+  height: 80px;
+  width: 80px;
+  background-color: aquamarine;
+  border: 1px solid black;
+}
