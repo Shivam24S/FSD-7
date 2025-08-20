@@ -1,0 +1,49 @@
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropbtn {
+  background: #0f1111; /* same as navbar */
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none; /* hidden */
+  position: absolute;
+  right: 0; /* align to right */
+  background-color: #1a1a1a; /* dark background */
+  min-width: 250px; /* size */
+  padding: 20px;
+  border-radius: 5px;
+  z-index: 1; /* stay on top */
+  column-count: 4; /* split into 2 columns */
+}
+
+.dropdown-content a {
+  color: #fff;
+  padding: 5px;
+  display: block;
+  text-decoration: none;
+  font-size: 14px;
+}
+.dropdown-content a:hover {
+  background: #333; /* highlight on hover */
+}
+
+.dropdown-content a {
+  color: #fff;
+  padding: 5px;
+  display: block;
+  text-decoration: none;
+  font-size: 14px;
+}
+.dropdown-content a:hover {
+  background: #333; /* highlight on hover */
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
